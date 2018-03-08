@@ -7,6 +7,14 @@ As a first step towards contributing an article we now ask you to provide:
 5. Logo: a high-resolution logo of your organization or initiative
 
 ## Guidelines for article content
+You can choose to contribute an article spanning 2, 3 or 4 pages in the magazine, containing text and images. This translates into the following:
+* Between 500 and 1200 words approximately for the main text and call-out-boxes (if any)
+* Two to 6 high-resolution high-quality images of the project, for example of: the created thing(s), your team/community working on the thing(s), conceptual models, diagrams, 3D renders
+* Author information: a summary of you, the author, in 50-100 words
+* Author profile picture: a high-resolution professional profile picture of you
+* Logo: a high-resolution logo of your organization or initiative
+
+## Guidelines for style and structure of content
 The goal of the Open Source World publication to inform and inspire about Open Design and Open Source Hardware. The intended magazine style will be visually attractive, with an easy-access design lay-out and lots of images. The publication is about results and practice, a 'show and tell' of interesting, inspiring, relevant, active and recent creative initiatives in Open Design and Open Source Hardware, both in stories, case studies and numbers/statistics. Besides the practical results, the publication also contains some easy to digest and lightweight information about relevant Open Design / Open Source Hardware topics.
 
 We ask you to broadly structure your article along the key questions "Why?", "How?" and "What?", in this order. To elaborate, let's state you are writing the article about an initiative of your organization. The (...%) indicates the length of the text relating to the entire article (100%).
