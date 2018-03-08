@@ -21,3 +21,4 @@ Als keep the following things in mind:
 * Specific actual results trump future predictions and visions
 * Storytelling trumps lists of statements
 * Being honest and open about obstacles (overcome) trumps 'all-went-fantastic-we-are-great'
+
