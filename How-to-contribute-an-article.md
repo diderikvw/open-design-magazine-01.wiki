@@ -1,10 +1,18 @@
-## Guidelines for submitting an article outline
-As a first step towards contributing an article we now ask you to provide:
-1. Outline: an outline/overview of what your article is about, following above guidelines, in approximately 150 words.
+The first step to contribute an article is to submit an outline of the article you have in mind.
+
+## Submitting an article outline
+For submitting an outline please provide:
+1. Outline: an outline/overview of what your article is about, in approximately 150 words (also see "Guidelines for style and structure of content" below to get a feel for what we are looking for).
 2. Picture: one high-resolution image of the initiative, either a (real-life) picture, a diagram, schematic or otherwise, showing (some of) the practical results
 3. Author information: a summary of you, the author, in 50-100 words
 4. Author profile picture: a high-resolution professional profile picture of you
 5. Logo: a high-resolution logo of your organization or initiative
+
+You can submit your outline materials in one of the following ways:
+* 
+* Contact [diderikvw](https://github.com/diderikvw) and send your materials via e-mail
+
+After your submit we will contact you to follow up.
 
 ## Guidelines for article content
 You can choose to contribute an article spanning 2, 3 or 4 pages in the magazine, containing text and images. This translates into the following:
