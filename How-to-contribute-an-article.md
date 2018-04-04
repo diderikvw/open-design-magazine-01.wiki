@@ -9,7 +9,8 @@ For submitting an outline please provide:
 5. Logo: a high-resolution logo of your organization or initiative
 
 You can submit your outline materials in one of the following ways:
-* 
+* Add your materials in a clone of this repository and create a Pull request; put the text in [article-outlines.md](https://github.com/diderikvw/open-design-magazine-01/blob/master/article-outlines.md); you can do this with GitBook Desktop or your favourite Markdown editor
+* Contact [diderikvw](https://github.com/diderikvw) and ask to be added as collaborator in the [GitBook Web project](https://www.gitbook.com/book/diderikvw/open-design-magazine-edition-01/details), then add your outline in the Article outlines chapter
 * Contact [diderikvw](https://github.com/diderikvw) and send your materials via e-mail
 
 After your submit we will contact you to follow up.
