@@ -1,4 +1,4 @@
-This is the Wiki for Open Design Magazine, containing practical information on how to create a new magazine edition and contribute an article.
+This is the Wiki for Open Design Magazine, containing practical information on how to contribute to a magazine edition in progress or create a new magazine edition.
 
 Use the links on the right to access the Wiki pages.
 
